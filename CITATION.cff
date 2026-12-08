@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "请使用 DOI 引用正式版。 Cite the published version using the DOI."
+title: "推演理论：从生命的持续耗散到神经需求、价值与主观意志"
+authors:
+  - family-names: Du
+    given-names: Jiangfeng
+    orcid: "https://orcid.org/0009-0006-4819-5531"
+version: "1.0"
+date-released: 2026-12-05
+doi: "10.5281/zenodo.24814294"
+url: "https://alitaos.com/projection-theory/v1.0"
+preferred-citation:
+  type: article
+  title: "推演理论：从生命的持续耗散到神经需求、价值与主观意志"
+  authors:
+    - family-names: Du
+      given-names: Jiangfeng
+      orcid: "https://orcid.org/0009-0006-4819-5531"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.24814294"
+  url: "https://doi.org/10.5281/zenodo.24814294"
+  publisher:
+    name: Zenodo
